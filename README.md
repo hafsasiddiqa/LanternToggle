@@ -1,20 +1,22 @@
-# Creative Theme Toggles
+# 🏮 Lantern - Delightful Theme Toggle
 
-Go beyond boring switches — bring your brand to life with delightful, personality-rich theme toggles users will love.
+A beautifully animated lantern-themed theme toggle that brings warmth and charm to your application's dark/light mode switching experience.
 
 ## ✨ Overview
 
-Creative Theme Toggles is a collection of handcrafted, animated theme toggles built with Next.js 14, TypeScript, TailwindCSS, and Framer Motion.
+Lantern is an elegant, animated theme toggle inspired by the gentle glow of a traditional lantern. Built with Next.js 14, TypeScript, TailwindCSS, and Framer Motion, this component transforms the simple act of theme-switching into a memorable experience.
 
-Each toggle tells a small visual story — blending motion, light, and emotion — to transform the simple act of theme-switching into a memorable experience.
+The lantern sways softly, lights up the night, and plays calming ambient sounds — creating an emotional connection with users through motion and reflection.
 
-## 🎨 Toggle Collection
+## 🏮 Features
 
-| Toggle                             | Description                                                                              | Highlight Feature                        |
-| :--------------------------------- | :--------------------------------------------------------------------------------------- | :--------------------------------------- |
-| 🏮 **Lantern Toggle**              | A glowing lantern that sways softly, lights up the night, and plays calm ambient sounds. | Animated reflection and stars            |
-| 🪩 **Mood Orb Toggle**             | A liquid-like orb that pulses with mood-based color gradients.                           | Framer Motion color transitions          |
-| 🌸 **Cherry Blossom Toggle**       | Cherry blossom petals fall gracefully in dark mode, soft petals in light mode.           | Petal physics + dual seasonal animation  |
+| Feature                          | Description                                                                              |
+| :------------------------------- | :--------------------------------------------------------------------------------------- |
+| **Gentle Animation**             | Smooth lantern swaying with realistic physics                                            |
+| **Ambient Sounds**               | Calming ambient sounds that play when switching themes                                   |
+| **Animated Reflection**          | Beautiful water reflection effect that responds to theme changes                         |
+| **Starry Background**            | Dynamic starry background that enhances the night mode experience                        |
+| **Responsive Design**            | Works seamlessly across all device sizes                                                 |
 
 ## 🧩 Tech Stack
 
@@ -35,8 +37,8 @@ Each toggle tells a small visual story — blending motion, light, and emotion �
 
 1. **Clone the repository**
    ```bash
-   git clone < https://github.com/hafsasiddiqa/creative-theme-toggles.git>
-   cd <your-project-name>
+   git clone https://github.com/your-username/lantern.git
+   cd lantern
    ```
 
 2. **Install dependencies**
@@ -50,7 +52,7 @@ Each toggle tells a small visual story — blending motion, light, and emotion �
    ```
 
 4. **Open your browser**
-   Visit [http://localhost:3000](http://localhost:3000) to see the application
+   Visit [http://localhost:3000](http://localhost:3000) to see the lantern in action
 
 ### Available Scripts
 
@@ -63,7 +65,7 @@ Each toggle tells a small visual story — blending motion, light, and emotion �
 
 "Every click should feel alive."
 
-Instead of static light/dark mode switches, these toggles introduce motion, reflection, and emotional depth. They're designed to delight users, strengthen brand personality, and make micro-interactions memorable.
+Instead of static light/dark mode switches, the Lantern toggle introduces motion, reflection, and emotional depth. It's designed to delight users and make micro-interactions memorable through the warm glow of a digital lantern.
 
 ## 🤝 Contributing
 

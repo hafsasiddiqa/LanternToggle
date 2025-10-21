@@ -9,6 +9,22 @@ const config: Config = {
   ],
   theme: {
     extend: {
+        colors: {
+          forest: {
+            dark: '#0F2D16',
+            medium: '#1A3E2F',
+            light: '#2C5F3D',
+          },
+          neutral: {
+            lightest: '#F1F5F9',
+            lighter: '#E2E8F0',
+            light: '#CBD5E1',
+          },
+          accent: {
+            mint: '#34D399',
+            emerald: '#10B981',
+          }
+        },
         animation: {
             ripple: 'ripple 1s linear forwards',
              bubble: 'bubble 3s infinite ease-in-out',
