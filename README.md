@@ -39,7 +39,7 @@ The lantern sways softly, lights up the night, and plays calming ambient sounds 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/lantern.git
+   git clone https://github.com/hafsasiddiqa/LanternToggle
    cd lantern
    ```
 
