@@ -17,6 +17,8 @@ The lantern sways softly, lights up the night, and plays calming ambient sounds 
 | **Animated Reflection**          | Beautiful water reflection effect that responds to theme changes                         |
 | **Starry Background**            | Dynamic starry background that enhances the night mode experience                        |
 | **Responsive Design**            | Works seamlessly across all device sizes                                                 |
+| **Easy Integration**             | Standalone component available for any React project                                     |
+| **Customizable**                 | Highly customizable props and styling options                                            |
 
 ## 🧩 Tech Stack
 
@@ -60,6 +62,16 @@ The lantern sways softly, lights up the night, and plays calming ambient sounds 
 - `npm run build` - Build the application for production
 - `npm run start` - Start the production server
 - `npm run lint` - Run ESLint to check for code issues
+
+## 📦 Integration Guide
+
+Looking to add this lantern toggle to your own project? Check out our comprehensive [Implementation Guide](./docs/IMPLEMENTATION_GUIDE.md) for step-by-step instructions on how to integrate the lantern toggle into any React application.
+
+The guide includes:
+- Standalone component for easy integration
+- Examples with different theme systems
+- Customization options
+- Dependency requirements
 
 ## 🪄 Design Philosophy
 
